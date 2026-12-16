@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "status": "research_use_redistribution_unresolved",
+  "sources": [
+    {
+      "source_id": "hf://datasets/DocTron-Hub/VinciCoder-1.6M-SFT",
+      "revision": "974a038fb6f695e7a935112d4df430926fc468b3",
+      "license_metadata": null,
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/datasets/DocTron-Hub/VinciCoder-1.6M-SFT"
+      ]
+    },
+    {
+      "source_id": "hf://datasets/DocTron-Hub/VinciCoder-42k-RL",
+      "revision": "ec765248607068f213e29c6f81a640c278ae7dd7",
+      "license_metadata": null,
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/datasets/DocTron-Hub/VinciCoder-42k-RL"
+      ]
+    },
+    {
+      "source_id": "hf://datasets/TencentARC/Plot2Code",
+      "revision": "cbf5847617361a3061dfde6b62c238aeec52442f",
+      "license_metadata": "Apache-2.0 dataset card; preserve Matplotlib BSD-3-Clause and Plotly MIT notices",
+      "authorizations": {
+        "training": "denied",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Benchmark-only; excluded from optimization. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/datasets/TencentARC/Plot2Code/tree/cbf5847617361a3061dfde6b62c238aeec52442f"
+      ]
+    },
+    {
+      "source_id": "hf://datasets/YipengGao/3DCode",
+      "revision": "0db485b63a2991231f0fad6c6e0dc01bcbbced1e",
+      "license_metadata": "MIT dataset card; bundled Infinigen factory scripts carry BSD-3-Clause terms",
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/datasets/YipengGao/3DCode/tree/0db485b63a2991231f0fad6c6e0dc01bcbbced1e"
+      ]
+    },
+    {
+      "source_id": "hf://models/DocTron-Hub/VinciCoder-7B",
+      "revision": "76c4c6e69abcb54041ca6440ed87a6ef66f31285",
+      "license_metadata": null,
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/DocTron-Hub/VinciCoder-7B/tree/76c4c6e69abcb54041ca6440ed87a6ef66f31285"
+      ]
+    },
+    {
+      "source_id": "hf://models/DocTron-Hub/VinciCoder-7B-SFT",
+      "revision": "aa5f505b4d1528ad265c6890113d8f6865706391",
+      "license_metadata": null,
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/DocTron-Hub/VinciCoder-7B-SFT/tree/aa5f505b4d1528ad265c6890113d8f6865706391"
+      ]
+    },
+    {
+      "source_id": "hf://models/DocTron-Hub/VinciCoder-8B",
+      "revision": "c27f6b81713e7d7166a41449fded06910a441d16",
+      "license_metadata": "Apache-2.0",
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/DocTron-Hub/VinciCoder-8B/tree/c27f6b81713e7d7166a41449fded06910a441d16"
+      ]
+    },
+    {
+      "source_id": "hf://models/DocTron-Hub/VinciCoder-8B-SFT",
+      "revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "license_metadata": null,
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/DocTron-Hub/VinciCoder-8B-SFT/tree/589af3a310e4f24b1df736d8263e90dceea4bb5a"
+      ]
+    },
+    {
+      "source_id": "hf://models/Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "license_metadata": "Apache-2.0",
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/tree/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+      ]
+    },
+    {
+      "source_id": "hf://models/facebook/dinov2-large",
+      "revision": "47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+      "license_metadata": "Apache-2.0 model repository metadata",
+      "authorizations": {
+        "training": "approved",
+        "evaluation": "approved",
+        "redistribution": "pending"
+      },
+      "decision_note": "Public release used for research training/evaluation under its upstream terms. Redistribution is not covered by this registry.",
+      "evidence": [
+        "https://huggingface.co/facebook/dinov2-large"
+      ]
+    }
+  ]
+}

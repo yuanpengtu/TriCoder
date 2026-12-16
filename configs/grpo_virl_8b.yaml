@@ -1,0 +1,114 @@
+# GRPO recipe (EasyR1 keys, confirmed against the pinned VinciCoder/EasyR1 launch
+# script). Launch through tricoder/training/grpo.py, which locks the values below,
+# supplies the upstream RewardConfig.num_gpus field and applies the stage-2
+# overrides used for TriCoder (see README, "Multi-task GRPO"):
+#   worker.rollout.temperature=0.7, top_p=1.0, top_k=-1 (one sampler for every
+#   task; the actor computes log-probs at the rollout temperature),
+#   worker.rollout.limit_images=<max images per row> (4 for image-to-3D),
+#   reward: tricoder/rewards/grpo_reward.py:compute_score with the 3D and
+#   FigCodeBench routes enabled.
+# Environment paths are mandatory and local.
+data:
+  train_files: ${oc.env:VINCICODER_RL_TRAIN_FILES}
+  val_files: ${oc.env:VINCICODER_RL_TRAIN_FILES}
+  prompt_key: problem
+  answer_key: answer
+  image_key: images
+  image_dir: ${oc.env:VINCICODER_RL_IMAGE_DIR}
+  override_chat_template: null
+  format_prompt: ${oc.env:VINCICODER_VIRL_FORMAT_PROMPT}
+  max_prompt_length: 6144
+  max_response_length: 10240
+  rollout_batch_size: 256
+  mini_rollout_batch_size: 256
+  val_batch_size: 1
+  shuffle: true
+  seed: 1
+  min_pixels: 262144
+  max_pixels: 4194304
+  filter_overlong_prompts: false
+
+algorithm:
+  adv_estimator: grpo
+  disable_kl: true
+  use_kl_loss: false
+  kl_coef: 0.0
+  online_filtering: false
+
+worker:
+  actor:
+    global_batch_size: 256
+    micro_batch_size_per_device_for_update: 1
+    micro_batch_size_per_device_for_experience: 2
+    ppo_epochs: 1
+    model:
+      model_path: ${oc.env:VINCICODER_VIRL_CHECKPOINT}
+      tokenizer_path: null
+      trust_remote_code: false
+      enable_gradient_checkpointing: true
+      freeze_vision_tower: false
+    optim:
+      lr: 1.0e-6
+      strategy: adamw_bf16
+      weight_decay: 1.0e-2
+      lr_warmup_ratio: 0.0
+    fsdp:
+      enable_full_shard: true
+      enable_cpu_offload: false
+      enable_rank0_init: true
+      torch_dtype: bf16
+    offload:
+      offload_params: true
+      offload_optimizer: true
+  rollout:
+    name: vllm
+    n: 8
+    temperature: 1.0
+    top_p: 1.0
+    seed: 1
+    limit_images: 1
+    max_num_batched_tokens: 22528
+    gpu_memory_utilization: 0.35
+    tensor_parallel_size: 4
+    val_override_config:
+      n: 1
+  reward:
+    reward_type: batch
+    reward_function: ${oc.env:VINCICODER_VIRL_REWARD_FUNCTION}
+    # A single scorer uses one separately reserved GPU, cuda:0 within Ray.
+    # Actor resources below exclude this allocation; no fractional sharing.
+    num_cpus: 1
+    num_gpus: 1
+    reward_function_kwargs:
+      format_weight: 0.1
+      model_path: ${oc.env:VINCICODER_DINO_MODEL_PATH}
+      reward_device: ${oc.env:VINCICODER_REWARD_DEVICE}
+      image_dir: ${oc.env:VINCICODER_RL_IMAGE_DIR}
+      render_runtime: ${oc.env:VINCICODER_RENDER_RUNTIME}
+      render_worker: ${oc.env:VINCICODER_RENDER_WORKER}
+      browser_root: ${oc.env:VINCICODER_BROWSER_ROOT}
+      tex_root: ${oc.env:VINCICODER_TEX_ROOT}
+      render_timeout: 30
+      batch_size: 16
+      max_tiles_per_batch: 4
+
+trainer:
+  total_epochs: 1
+  max_steps: null
+  project_name: vincicoder_virl
+  experiment_name: original_sft_8b_grpo
+  logger: [console]
+  # Default layout: four 4-GPU hosts, 16 actor GPUs total (the launcher picks
+  # eight 2-GPU hosts for --runtime gpu2; --nnodes overrides). Reward GPUs
+  # are a separate allocation, never deducted from actor hosts.
+  nnodes: 4
+  n_gpus_per_node: 4
+  val_freq: -1
+  val_before_train: false
+  val_only: false
+  save_freq: 5
+  save_limit: 30
+  save_model_only: false
+  save_checkpoint_path: ${oc.env:VINCICODER_VIRL_OUTPUT_DIR}
+  load_checkpoint_path: null
+  find_last_checkpoint: false

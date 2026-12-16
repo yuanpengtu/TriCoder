@@ -1,0 +1,453 @@
+{
+  "status": "planning_only_not_a_runnable_trainer_config",
+  "training_started": false,
+  "source_use_policy": {
+    "artifact": "configs/source_use_policy.json",
+    "expected_registry_sha256": "0f6aa5c8d7432063505be4042d63fa79e507d995ae835f1ce5a743e74cbad959"
+  },
+  "hardware": {
+    "training_accelerator": "NVIDIA 4-GPU host",
+    "supported_training_accelerators": ["GPU4", "GPU2"],
+    "remote_resource_priority": ["gpu4", "gpu2"],
+    "training_accelerator_aliases": [],
+    "fallback_accelerator_allowed": false,
+    "gpu_count": null,
+    "machine_topology": null,
+    "status": "gpu4_preferred_gpu2_supported"
+  },
+  "common": {
+    "new_total_token_budget_per_run": 145000000,
+    "budget_stop_mode": "first_complete_optimizer_update_at_or_above",
+    "max_overshoot_updates": 1,
+    "max_overshoot_token_rule": "at_most_one_planned_global_total_token_update",
+    "report_actual_budget_overshoot": true,
+    "budget_counts": [
+      "input_text",
+      "visual_tokens",
+      "output_text"
+    ],
+    "mixture_counts": "supervised_output_tokens",
+    "context_length_candidates": [
+      8192,
+      16384,
+      34816
+    ],
+    "context_length_final": 34816,
+    "initial_seeds": [
+      42,
+      43,
+      44
+    ],
+    "precision": "bf16",
+    "freeze_vision_encoder": true,
+    "freeze_vision_projector": true,
+    "effective_batch_size": 8,
+    "image_token_limit": 4096,
+    "text_to_image_3d_mix": 0.5,
+    "artifact_revision_policy": "pin_model_tokenizer_and_processor_to_immutable_hugging_face_commits_per_experiment",
+    "dataset_manifest": "store://tricoder/3dcode_training_data_20261012/mirror_manifest.json#sha256=75807a1d09c0a7ba3f3ecf41e225686886efb66432fda930cea640eff9820aad",
+    "budget_status": "coverage_audit_complete_and_frozen",
+    "coverage_audit_processor_mode": "pinned_processor_tokenizer_cpu_only",
+    "within_2d_subtask_weights": "natural_vincicoder_sft_source_proportions_direct_only_refinement_excluded"
+  },
+  "methods": {
+    "full": {
+      "scope": "all_language_model_parameters",
+      "learning_rate": 2e-05
+    },
+    "lora": {
+      "rank": 64,
+      "scope": "supported_language_attention_and_mlp_linear_layers",
+      "quantized_base": false,
+      "learning_rate": 0.0004
+    }
+  },
+  "experiments": [
+    {
+      "id": "A",
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "tokenizer_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "processor_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "model_repo_license": "apache-2.0",
+      "license_status": "training_use_approved",
+      "artifact_readiness": "complete_payload_downloaded_upstream_and_verified",
+      "runtime_compatibility_status": "passed_on_gpu4",
+      "mixture": {
+        "3d": 1.0,
+        "vinci_2d": 0.0
+      }
+    },
+    {
+      "id": "B",
+      "model": "DocTron-Hub/VinciCoder-8B-SFT",
+      "model_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "tokenizer_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "processor_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "model_repo_license": null,
+      "license_status": "training_use_approved",
+      "artifact_readiness": "checkpoint_local_static_config_only_not_runtime_loaded",
+      "runtime_compatibility_status": "passed_on_gpu4",
+      "mixture": {
+        "3d": 1.0,
+        "vinci_2d": 0.0
+      }
+    },
+    {
+      "id": "C",
+      "model": "DocTron-Hub/VinciCoder-8B-SFT",
+      "model_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "tokenizer_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "processor_revision": "589af3a310e4f24b1df736d8263e90dceea4bb5a",
+      "model_repo_license": null,
+      "license_status": "training_use_approved",
+      "artifact_readiness": "checkpoint_local_static_config_only_not_runtime_loaded",
+      "runtime_compatibility_status": "passed_on_gpu4",
+      "mixture": {
+        "3d": 0.8,
+        "vinci_2d": 0.2
+      }
+    }
+  ],
+  "evaluation": {
+    "official_inventories": {
+      "3dcodebench": {
+        "artifact": "configs/3dcodebench_official_target_inventory.json",
+        "expected_inventory_sha256": "fab3c928af5e9a34136ef49dd27f3230429e1ebbef1af0c4d3f4a3b4fcfcf6f8",
+        "source_repository": "YipengGao/3DCode",
+        "source_revision": "0db485b63a2991231f0fad6c6e0dc01bcbbced1e",
+        "source_path": "3DCodeBench",
+        "expected_case_count": 212
+      }
+    },
+    "initial_tracks": [
+      "single_shot_text_to_3d",
+      "single_shot_image_to_3d"
+    ],
+    "later_tracks": [
+      "multi_turn",
+      "coding_agent"
+    ],
+    "use_official_test_for_selection": false,
+    "report_factory_holdout_separately": true,
+    "periodic_split": "validation_only",
+    "selection_metric": "none_final_checkpoint",
+    "selection_track_aggregation": "image_track_only_factory_group_macro_mean",
+    "selection_tiebreaker": [
+      "higher_execution_rate",
+      "earlier_checkpoint"
+    ],
+    "selection_rule_required_before_production": true,
+    "best_checkpoint_candidates": "final_checkpoint_only",
+    "official_test_after_selection_locked": true,
+    "async_queue_must_be_bounded": true,
+    "primary_track": "single_shot_image_to_3d",
+    "selection_rule_status": "verified_and_pinned",
+    "single_selected_checkpoint_for_all_tracks": true,
+    "expected_manifest_defines_denominator": true,
+    "metric_specific_failure_rules": true,
+    "initial_mode": "synchronous",
+    "fast_validation_max_total_tokens": 128000,
+    "rendered_3d_max_instances_per_track": 212,
+    "retention_2d_max_instances_per_domain": 16,
+    "subset_limits_status": "proposed_freeze_after_coverage_and_cost_pilot"
+  },
+  "required_runs": [
+    {
+      "id": "A-full",
+      "setting": "A",
+      "method": "full"
+    },
+    {
+      "id": "A-lora",
+      "setting": "A",
+      "method": "lora"
+    },
+    {
+      "id": "B-full",
+      "setting": "B",
+      "method": "full"
+    },
+    {
+      "id": "B-lora",
+      "setting": "B",
+      "method": "lora"
+    },
+    {
+      "id": "C-full",
+      "setting": "C",
+      "method": "full"
+    },
+    {
+      "id": "C-lora",
+      "setting": "C",
+      "method": "lora"
+    }
+  ],
+  "all_six_runs_required": true,
+  "periodic_events": {
+    "status": "proposed_defaults_freeze_after_pilot",
+    "token_counter": "global_consumed_non_padding_input_visual_output_tokens",
+    "trigger_boundary": "completed_optimizer_step",
+    "log_every_optimizer_steps": 10,
+    "save_every_total_tokens": 5000000,
+    "fast_validation_every_total_tokens": 1000000,
+    "rendered_validation_every_total_tokens": 10000000,
+    "validate_before_training": true,
+    "validate_at_end": true,
+    "save_at_end": true,
+    "coalesce_same_state_events": true
+  },
+  "checkpointing": {
+    "keep_latest_resumable": 3,
+    "keep_best_completed_rendered_validation": true,
+    "keep_final": true,
+    "pin_pending_evaluation_checkpoints": true,
+    "atomic_publication": true,
+    "save_optimizer_scheduler_rng_sampler_and_token_state": true,
+    "strict_same_world_size_resume": true
+  },
+  "language_policy": {
+    "repository": "en",
+    "conversation": "zh_allowed"
+  },
+  "data_split": {
+    "status": "approved_frozen_after_lineage_audit",
+    "group_by": "factory_and_template_lineage",
+    "fractions": {
+      "train": 0.8,
+      "validation": 0.1,
+      "test": 0.1
+    },
+    "seed": 42,
+    "shared_across_all_six_runs": true,
+    "exclude_official_instances_from_train_and_validation": true,
+    "exclude_official_target_hashes_from_train_and_validation": true,
+    "require_disjoint_lineage_groups_across_splits": true,
+    "require_cross_factory_template_similarity_audit": true,
+    "unresolved_cross_split_template_clusters_block_manifest": true,
+    "three_d_row_evidence": {
+      "status": "required_for_every_retained_3d_train_validation_row_before_gate1_exit",
+      "schema_version": 1,
+      "required_row_binding_fields": [
+        "sample_id",
+        "source_revision",
+        "target_sha256",
+        "reference_render_sha256s"
+      ],
+      "required_evidence_record_fields": [
+        "evidence_kind",
+        "evidence_sha256",
+        "execution_environment_revision",
+        "isolation_profile_id",
+        "isolation_profile_revision",
+        "isolation_profile_sha256",
+        "isolation_control_attestation_sha256"
+      ],
+      "evidence_record_digest_algorithm": "sha256_canonical_json_sorted_keys_compact_utf8_omit_evidence_sha256_v1",
+      "approved_isolation_profile": {
+        "profile_id": "sandbox_blender501_squashfs_unit",
+        "revision": "runtime-3fc1bbaa54e96778-supervisor-5139be07dde5ca8c",
+        "sha256": "f11c7abed9f86a0317fd6f16fba3cfa5d3fa5575df5c247d4b6de51b27c13eca",
+        "controls": {
+          "network_access": "denied",
+          "credential_access": "denied",
+          "wall_time_seconds": 900,
+          "cpu_time_seconds": 1800,
+          "memory_bytes": 8589934592,
+          "max_processes": 128,
+          "max_output_bytes": 201326592
+        }
+      },
+      "profile_identity_and_limits_must_be_non_null": true,
+      "evidence_profile_must_exactly_match_config_pin": true,
+      "control_attestation_required": true,
+      "control_attestation_digest_algorithm": "sha256_canonical_json_sorted_keys_compact_utf8_omit_attestation_sha256_v1",
+      "control_attestation_fields": [
+        "isolation_profile_id",
+        "isolation_profile_revision",
+        "isolation_profile_sha256",
+        "network_access_effective",
+        "credential_access_effective",
+        "wall_time_limit_seconds_effective",
+        "cpu_time_limit_seconds_effective",
+        "memory_limit_bytes_effective",
+        "process_count_limit_effective",
+        "output_bytes_limit_effective"
+      ],
+      "control_attestation_must_match_profile_digest": true,
+      "control_attestation_payload_binds_profile_sha256": true,
+      "effective_resource_limits_must_be_no_looser_than_profile": true,
+      "positive_control_attestation_fixture_must_pass": true,
+      "control_attestation_one_field_mutations_must_fail": [
+        "isolation_profile_id",
+        "isolation_profile_revision",
+        "isolation_profile_sha256",
+        "isolation_control_attestation_sha256",
+        "network_access_effective",
+        "credential_access_effective",
+        "wall_time_limit_seconds_effective",
+        "cpu_time_limit_seconds_effective",
+        "memory_limit_bytes_effective",
+        "process_count_limit_effective",
+        "output_bytes_limit_effective"
+      ],
+      "unresolved_profile_outcome": "block_gate1",
+      "unsafe_or_missing_control_attestation_outcome": "block_gate1",
+      "accepted_evidence_kinds": [
+        "isolated_execution_alignment",
+        "content_hash_matched_validated_artifact"
+      ],
+      "execution_policy": "resource_limited_no_credentials",
+      "missing_or_stale_evidence_outcome": "exclude_row_and_block_gate1_if_retained",
+      "unapproved_profile_outcome": "exclude_row_and_block_gate1_if_retained",
+      "unsafe_control_outcome": "exclude_row_and_block_gate1_if_retained",
+      "spot_check_satisfies_row_requirement": false
+    },
+    "report_train_validation_unseen_family_exposure": true,
+    "report_official_family_exposure_strata": true,
+    "replay_holdout_is_not_proof_of_unseen_2d_data": true
+  },
+  "pilot": {
+    "preferred_backend": "ms-swift",
+    "repository": "https://github.com/modelscope/ms-swift",
+    "revision": "dc6f9d9f858d4bf34cdf3b218ddc05343c8209d6",
+    "license": "Apache-2.0",
+    "revision_status": "main_resolved_to_immutable_commit",
+    "runtime_validation_status": "not_installed_or_validated_on_gpu2_with_qwen3_vl",
+    "feasibility_pilot_is_throughput_pilot": true,
+    "minimum_consecutive_finite_updates": 5,
+    "require_checkpoint_save_reload": true,
+    "required_feasibility_checks": [
+      "five_consecutive_finite_optimizer_updates",
+      "checkpoint_save",
+      "checkpoint_reload"
+    ],
+    "cap_before_feasibility_checks_outcome": "inconclusive_not_passed",
+    "minimum_steady_updates_for_usable_throughput": 20,
+    "cap_before_minimum_steady_updates_outcome": "inconclusive_no_launch",
+    "throughput_target_steady_updates": [
+      20,
+      50
+    ],
+    "throughput_pilot_method_count": 2,
+    "throughput_pilots_separate_from_lr_trials": true,
+    "throughput_pilots_max_total_tokens": 10000000,
+    "throughput_pilots_max_elapsed_minutes": 60,
+    "throughput_max_optimizer_updates": 50,
+    "throughput_max_total_tokens": 5000000,
+    "throughput_max_elapsed_minutes": 30,
+    "stop_at_first_cap": true,
+    "token_cap_scope": "global_input_visual_output_tokens_for_planned_optimizer_updates",
+    "token_cap_mode": "strict_pre_update_no_overshoot",
+    "elapsed_cap_scope": "process_start_including_model_load_updates_checkpoint_and_validation",
+    "wall_cap_enforcement": "supervisor_hard_terminate_at_deadline",
+    "wall_cap_timeout_outcome": "inconclusive_preserve_last_complete_checkpoint",
+    "deadline_covers": [
+      "model_load",
+      "optimizer_update",
+      "checkpoint_save",
+      "checkpoint_reload",
+      "validation"
+    ],
+    "abort_inflight_update_before_optimizer_commit_at_wall_cap": true,
+    "lr_candidates_per_method": 4,
+    "lr_candidate_values": {
+      "full": [5e-06, 1e-05, 2e-05, 4e-05],
+      "lora": [5e-05, 0.0001, 0.0002, 0.0004]
+    },
+    "lr_trial_max_total_tokens": 5000000,
+    "lr_trial_max_optimizer_updates": 50,
+    "lr_trial_max_elapsed_minutes": 30,
+    "lr_trial_stop_at_first_cap": true,
+    "lr_trial_token_cap_scope": "global_input_visual_output_tokens_for_planned_optimizer_updates",
+    "lr_trial_token_cap_mode": "strict_pre_update_no_overshoot",
+    "lr_trial_elapsed_cap_scope": "process_start_including_model_load_updates_checkpoint_and_validation",
+    "lr_trial_wall_cap_enforcement": "supervisor_hard_terminate_at_deadline",
+    "lr_trial_required_checks": [
+      "validation_complete",
+      "finite_primary_metric"
+    ],
+    "lr_trial_cap_outcome": "inconclusive_excluded_from_lr_selection_if_required_checks_missing",
+    "lr_candidate_complete_settings": [
+      "A",
+      "B"
+    ],
+    "lr_candidate_missing_cell_policy": "ineligible",
+    "lr_candidate_validation_protocol_identity_fields": [
+      "validation_manifest_sha256",
+      "validation_subset_ids_sha256",
+      "subset_digest_canonicalization",
+      "subset_selection_protocol_revision",
+      "scorer_revision",
+      "selection_metric",
+      "aggregation_version"
+    ],
+    "lr_validation_protocol": {
+      "validation_manifest_sha256": "b7c4212b69a3c73289e3566aa0c6826cf978c8c35d8854aa135e290ff355c94c",
+      "validation_subset_ids_sha256": "d5d60b45d40cbb101c5f69443edf50be9f722f920eee3e27200d5ed3d4431b98",
+      "subset_digest_canonicalization": "sha256_of_sorted_unique_sample_id_utf8_lines_lf_terminated_v1",
+      "subset_selection_protocol_revision": "first_2M_tokens_of_sample_id_sorted_context16384_filtered_validation_v1",
+      "scorer_revision": "fast_validation_loss_token_normalized_v1@fcd5ad92",
+      "selection_metric": "fast_validation_loss_lower_is_better",
+      "aggregation_version": "mean_over_A_B_v1"
+    },
+    "lr_validation_protocol_identity_source": "pilot.lr_validation_protocol",
+    "lr_validation_protocol_required_non_null_fields": [
+      "validation_manifest_sha256",
+      "validation_subset_ids_sha256",
+      "subset_digest_canonicalization",
+      "subset_selection_protocol_revision",
+      "scorer_revision",
+      "selection_metric",
+      "aggregation_version"
+    ],
+    "lr_validation_protocol_null_or_mismatch_outcome": "reject_trial_cell_mark_candidate_ineligible",
+    "lr_validation_protocol_match_scope": "identical_across_all_16_trial_cells",
+    "lr_min_complete_candidates_per_method": 2,
+    "lr_selection_inconclusive_outcome": "block_launch_no_lr_selected",
+    "lr_selection_tiebreaker": [
+      "lower_mean_final_fast_validation_loss",
+      "lower_learning_rate"
+    ],
+    "lr_search_trial_count": 16,
+    "lr_search_max_total_tokens": 80000000,
+    "bounded_tuning_max_total_tokens": 90000000,
+    "bounded_tuning_max_elapsed_minutes": 540,
+    "lr_selection": "one_lr_per_method_by_mean_final_fast_validation_loss_over_A_B_shared_with_C",
+    "restart_main_runs_from_original_initializations": true,
+    "checkpoint_and_periodic_validation_overhead_target_fraction": 0.2
+  },
+  "matrix_smoke": {
+    "optimizer_update_data_split": "train",
+    "validation_data_split": "validation",
+    "validation_access_phase": "final_evaluator_only",
+    "official_test_data_access": false,
+    "max_optimizer_updates_per_configuration": 5,
+    "max_total_tokens_per_configuration": 1000000,
+    "max_elapsed_minutes_per_configuration": 30,
+    "stop_at_first_cap": true,
+    "token_cap_scope": "global_input_visual_output_tokens_for_planned_optimizer_updates",
+    "token_cap_mode": "strict_pre_update_no_overshoot",
+    "elapsed_cap_scope": "process_start_including_model_load_updates_checkpoint_and_validation",
+    "wall_cap_enforcement": "supervisor_hard_terminate_at_deadline",
+    "wall_cap_timeout_outcome": "inconclusive_preserve_last_complete_checkpoint",
+    "deadline_covers": [
+      "model_load",
+      "optimizer_update",
+      "checkpoint_save",
+      "checkpoint_reload",
+      "validation"
+    ],
+    "abort_inflight_update_before_optimizer_commit_at_wall_cap": true,
+    "save_after_optimizer_updates": 4,
+    "resume_update_is_final_capped_update": true,
+    "required_checks": [
+      "checkpoint_save",
+      "checkpoint_reload",
+      "resume_one_update",
+      "validation"
+    ],
+    "inconclusive_if_required_check_missing_at_cap": true
+  }
+}

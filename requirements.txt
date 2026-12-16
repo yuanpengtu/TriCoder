@@ -1,0 +1,25 @@
+# Core Python dependencies (Python 3.12). Install a CUDA-enabled PyTorch build
+# for your platform first (the experiments used torch 2.8 with CUDA 12.8), then:
+#   pip install -r requirements.txt
+# GRPO additionally needs the pinned VinciCoder/EasyR1 checkout in
+# third_party/VinciCoder (see README) and its vLLM (0.11.0) runtime.
+transformers==4.57.1
+accelerate==1.10.1
+peft==0.17.1
+datasets==3.6.0
+pyarrow==21.0.0
+qwen-vl-utils==0.0.14
+pillow==11.3.0
+numpy
+scipy
+pyyaml
+omegaconf==2.3.0
+ray[default,cgraph]==2.48.0
+tensordict==0.10.0
+torchdata==0.11.0
+codetiming==1.4.0
+mathruler==0.1.0
+vllm==0.11.0
+# Test-time 3D fitting / selection
+trimesh==4.4.9
+scikit-image==0.25.2

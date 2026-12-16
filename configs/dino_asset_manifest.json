@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "dinov2-large",
+      "repo_id": "facebook/dinov2-large",
+      "revision": "47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+      "model_payload_hashes": [
+        {
+          "path": ".gitattributes",
+          "size_bytes": 1519,
+          "upstream_lfs_sha256": null,
+          "upstream_git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+        },
+        {
+          "path": "README.md",
+          "size_bytes": 3033,
+          "upstream_lfs_sha256": null,
+          "upstream_git_blob_sha1": "3d7671e166807a113f7f8d3e1b79ebf0c32bc85d",
+          "sha256": "0be39948cdb4f4c364c505c039cffe26ba8097b7300bf55f361952c8b17a5fee"
+        },
+        {
+          "path": "config.json",
+          "size_bytes": 549,
+          "upstream_lfs_sha256": null,
+          "upstream_git_blob_sha1": "5def28dd2a0ecb2561a4649703f13c4dc595ee95",
+          "sha256": "12df51c069a2dc1305e34ba71ef58bc2407ea553b75f4722a1715c1bce3bbed0"
+        },
+        {
+          "path": "model.safetensors",
+          "size_bytes": 1217522888,
+          "upstream_lfs_sha256": "399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23",
+          "upstream_git_blob_sha1": "eab590d1cb1cab75defce430c5baa475c7d203de",
+          "sha256": "399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size_bytes": 436,
+          "upstream_lfs_sha256": null,
+          "upstream_git_blob_sha1": "ff5b47c2edcd1d3556d63c01a65d93b58b9efce1",
+          "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size_bytes": 1217614569,
+          "upstream_lfs_sha256": "8320e4778a7f8850d10f30d97e9138438e1851af1576fea789c43746140cc655",
+          "upstream_git_blob_sha1": "26921e001d460c7950c8d4fcdfd334454effcdc7",
+          "sha256": "8320e4778a7f8850d10f30d97e9138438e1851af1576fea789c43746140cc655"
+        }
+      ]
+    }
+  ]
+}

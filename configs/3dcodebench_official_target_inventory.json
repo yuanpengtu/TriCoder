@@ -1,0 +1,1079 @@
+{
+  "schema_version": 1,
+  "inventory_type": "official_code_target_hashes",
+  "hash_algorithm": "sha256",
+  "target_hash_semantics": "SHA-256 of raw target-file bytes; targets are not executed",
+  "source": {
+    "repository": "YipengGao/3DCode",
+    "revision": "0db485b63a2991231f0fad6c6e0dc01bcbbced1e",
+    "path": "3DCodeBench",
+    "uri": "https://huggingface.co/datasets/YipengGao/3DCode/tree/0db485b63a2991231f0fad6c6e0dc01bcbbced1e/3DCodeBench"
+  },
+  "expected_case_count": 212,
+  "actual_case_count": 212,
+  "unique_target_hash_count": 212,
+  "target_hash_set_sha256": "64842f61e7471a13acf949b8cfeef72d46f75e561c7df7fc530a38adfc1c6d9f",
+  "targets": [
+    {
+      "case_id": "AgaveMonocot_seed0",
+      "path": "AgaveMonocot_seed0/AgaveMonocot_seed0.py",
+      "sha256": "729d1d04c6ebbd573828719ab698182e732ed3b5f1001bcd52fc653066edecb5"
+    },
+    {
+      "case_id": "AquariumTank_seed0",
+      "path": "AquariumTank_seed0/AquariumTank_seed0.py",
+      "sha256": "b6ddd1c277726ad637a5f0f9f5f9a6bef64b3bb79d533a5f58c63869aa1d4343"
+    },
+    {
+      "case_id": "ArmChair_seed0",
+      "path": "ArmChair_seed0/ArmChair_seed0.py",
+      "sha256": "92f8a2df5db0ae663de264d28caf6f60cea9e402a831b00dcfaad60cbf548541"
+    },
+    {
+      "case_id": "Auger_seed0",
+      "path": "Auger_seed0/Auger_seed0.py",
+      "sha256": "457ff21eaf5f65e590018b38d433e50fcd33936c9d453da3ee2288c0f887906d"
+    },
+    {
+      "case_id": "Balloon_seed0",
+      "path": "Balloon_seed0/Balloon_seed0.py",
+      "sha256": "537a3803dc38fb07cefe3a03642a668cdb50c952cadcdd3f2a956f7cbf01f4eb"
+    },
+    {
+      "case_id": "BananaMonocot_seed0",
+      "path": "BananaMonocot_seed0/BananaMonocot_seed0.py",
+      "sha256": "27a4d0574229c38bfb071eb924ea663f42247cfa429afd42cb5f1eddb1cf9679"
+    },
+    {
+      "case_id": "BasketBase_seed0",
+      "path": "BasketBase_seed0/BasketBase_seed0.py",
+      "sha256": "cc0d3e72132c58e22a89d2ce77f3e7eaeeedb11f32dc652e5a1051c1c452614e"
+    },
+    {
+      "case_id": "BathroomSink_seed0",
+      "path": "BathroomSink_seed0/BathroomSink_seed0.py",
+      "sha256": "11ae90ec02a817c4e8b3aeb3611ca8a6af8045475c4f7b1b9165fec9d4aeab68"
+    },
+    {
+      "case_id": "Bathtub_seed0",
+      "path": "Bathtub_seed0/Bathtub_seed0.py",
+      "sha256": "452978d296a29f5b85efbcef9b9bf1acf5cf168252c2534e65593db4461d68d6"
+    },
+    {
+      "case_id": "BedFrame_seed0",
+      "path": "BedFrame_seed0/BedFrame_seed0.py",
+      "sha256": "7f8870b65b605033f092298f87b9f47978aeb6aa7896bdf33d8b5f32edf14420"
+    },
+    {
+      "case_id": "Bed_seed0",
+      "path": "Bed_seed0/Bed_seed0.py",
+      "sha256": "6a49aa0fab98954cb56cfb57aa2ba12145a2f526fed88b71de799dcf2892edde"
+    },
+    {
+      "case_id": "Beetle_seed0",
+      "path": "Beetle_seed0/Beetle_seed0.py",
+      "sha256": "9b15d9b60ece0643747af8e8e6eb39f3e57e9db46e81654d47116ccd1701897b"
+    },
+    {
+      "case_id": "BeverageFridge_seed0",
+      "path": "BeverageFridge_seed0/BeverageFridge_seed0.py",
+      "sha256": "4d5380be63857b3abf6f9f2f5d7fd9139ede968b842131de5ec4b93c944b97dd"
+    },
+    {
+      "case_id": "Bird_seed0",
+      "path": "Bird_seed0/Bird_seed0.py",
+      "sha256": "6ccec136d843b121538b20204cabe3ce366280948a8c73c50a9e1907408af5ed"
+    },
+    {
+      "case_id": "Blanket_seed0",
+      "path": "Blanket_seed0/Blanket_seed0.py",
+      "sha256": "1d9affafba67ffe2fab9790261b668d4b6e39a1b5ce2019cd607b7f324d61072"
+    },
+    {
+      "case_id": "BlenderRock_seed0",
+      "path": "BlenderRock_seed0/BlenderRock_seed0.py",
+      "sha256": "3f0904d73173a473b6060bf599789f07df72d21427dfe4f469a19931ac4e26ad"
+    },
+    {
+      "case_id": "BookColumn_seed0",
+      "path": "BookColumn_seed0/BookColumn_seed0.py",
+      "sha256": "2fc107e7cd7e67208e69d4be995c985769b63196b2aeccbd39c1283b9b3d4da0"
+    },
+    {
+      "case_id": "BookStack_seed0",
+      "path": "BookStack_seed0/BookStack_seed0.py",
+      "sha256": "6fa0395068e5545e4ce239cfa5ca41760486c322e643e6a686585b9396df8d24"
+    },
+    {
+      "case_id": "Book_seed0",
+      "path": "Book_seed0/Book_seed0.py",
+      "sha256": "20d021e08f268eeab3c6c30c5d6e64111f86bda6715b1940e7fe691301565e6d"
+    },
+    {
+      "case_id": "Bottle_seed0",
+      "path": "Bottle_seed0/Bottle_seed0.py",
+      "sha256": "15b82496921d426a4c656cec29fad3862fa23115cbd551061ec360ba7d3a3553"
+    },
+    {
+      "case_id": "BoulderPile_seed0",
+      "path": "BoulderPile_seed0/BoulderPile_seed0.py",
+      "sha256": "7753ca7708ee79ccaf90a7313f30741e8f315b4de6644ff1706cfb5e1c0940b3"
+    },
+    {
+      "case_id": "Boulder_seed0",
+      "path": "Boulder_seed0/Boulder_seed0.py",
+      "sha256": "f533fe1dd9a6b7e931bbe77067c915ce3ab427a5838670d07da4b40ae20c49d9"
+    },
+    {
+      "case_id": "Bowl_seed0",
+      "path": "Bowl_seed0/Bowl_seed0.py",
+      "sha256": "7594863773b2302d380583198747685c141c8f45c796276434fef53d63a68b6f"
+    },
+    {
+      "case_id": "BoxComforter_seed0",
+      "path": "BoxComforter_seed0/BoxComforter_seed0.py",
+      "sha256": "04ede998d2ba8c7c4bb809faab0d134909b93dd8d353969434b934c36022be98"
+    },
+    {
+      "case_id": "BrainCoral_seed0",
+      "path": "BrainCoral_seed0/BrainCoral_seed0.py",
+      "sha256": "9da98678afe5d9ebc9678ff09aa0a93edfb93255466c9df03ab0bbb432648456"
+    },
+    {
+      "case_id": "Branch_seed0",
+      "path": "Branch_seed0/Branch_seed0.py",
+      "sha256": "a1d5fa149ac3460c833ffcb0395b784e0265d37127620b737956d2b3e771b83d"
+    },
+    {
+      "case_id": "BushCoral_seed0",
+      "path": "BushCoral_seed0/BushCoral_seed0.py",
+      "sha256": "0b9cc4c851467f92f2d8825c4942373918946c719f946353359f2ae747761c62"
+    },
+    {
+      "case_id": "Bush_seed0",
+      "path": "Bush_seed0/Bush_seed0.py",
+      "sha256": "57da9fcdc29252b7cb145e98da140d16d131d3ded31bf4cf306e6cd5e4b4a69a"
+    },
+    {
+      "case_id": "CabinetDoorBase_seed0",
+      "path": "CabinetDoorBase_seed0/CabinetDoorBase_seed0.py",
+      "sha256": "48f1f5e896f53bea4830937532f4fb393c5c40095d5cf0c5a325227c0b2ad661"
+    },
+    {
+      "case_id": "CabinetDoorIkea_seed0",
+      "path": "CabinetDoorIkea_seed0/CabinetDoorIkea_seed0.py",
+      "sha256": "46c802e46dadea62563b7c4af6a0152de4708b1dbe4322c6c888fc66fbc7f134"
+    },
+    {
+      "case_id": "CabinetDrawerBase_seed0",
+      "path": "CabinetDrawerBase_seed0/CabinetDrawerBase_seed0.py",
+      "sha256": "67108ac001eb4f679c1ebf588be25df8d3ecce751e1939d4d6a0f719af58ac47"
+    },
+    {
+      "case_id": "Cabinet_seed0",
+      "path": "Cabinet_seed0/Cabinet_seed0.py",
+      "sha256": "2900bbb66dd7890e2f1ff8d1818fb6efe7b552a5376cef1da0cf641c54180c2a"
+    },
+    {
+      "case_id": "Can_seed0",
+      "path": "Can_seed0/Can_seed0.py",
+      "sha256": "b01eaa7173824d0069d6bc9dfad3597b10bc95f9833f43dba087bcccf4b7a805"
+    },
+    {
+      "case_id": "CantileverStaircase_seed0",
+      "path": "CantileverStaircase_seed0/CantileverStaircase_seed0.py",
+      "sha256": "0b0251d37fe77fc376f58214d2d631bd5df37e0ed5c7b02d487fbead064baf1b"
+    },
+    {
+      "case_id": "Carnivore_seed0",
+      "path": "Carnivore_seed0/Carnivore_seed0.py",
+      "sha256": "0dc351392a43580fa84ce1457e416d421078812bea257bb9e9ab2b1be38f91e1"
+    },
+    {
+      "case_id": "CauliflowerCoral_seed0",
+      "path": "CauliflowerCoral_seed0/CauliflowerCoral_seed0.py",
+      "sha256": "d558f90040d9cd7792329734712f7df62b9cade3bb3a7370f9bbe304d0cecd5a"
+    },
+    {
+      "case_id": "CeilingClassicLamp_seed0",
+      "path": "CeilingClassicLamp_seed0/CeilingClassicLamp_seed0.py",
+      "sha256": "227e4cfb2942bf6e7e97816235ebdcff76e07eaaceaedadd189b8ebcde1fd684"
+    },
+    {
+      "case_id": "CeilingLight_seed0",
+      "path": "CeilingLight_seed0/CeilingLight_seed0.py",
+      "sha256": "8789c045461597370e557373d03b01e2712cfc7c72029e323195b6d6b7a51988"
+    },
+    {
+      "case_id": "CellShelf_seed0",
+      "path": "CellShelf_seed0/CellShelf_seed0.py",
+      "sha256": "f7edd5d276212fd3de5379f2d14efd945c620c68df6c49003426dd09822ac1dc"
+    },
+    {
+      "case_id": "Chameleon_seed0",
+      "path": "Chameleon_seed0/Chameleon_seed0.py",
+      "sha256": "daa225e2f09d043ca66cf754c8e7806beee7e990142a26f77ee4b205b31488e7"
+    },
+    {
+      "case_id": "Chopsticks_seed0",
+      "path": "Chopsticks_seed0/Chopsticks_seed0.py",
+      "sha256": "592b26e2d81afac42e58a035d970a8a590d8870d7e24a2d71dc2a6c53d04656c"
+    },
+    {
+      "case_id": "Clam_seed0",
+      "path": "Clam_seed0/Clam_seed0.py",
+      "sha256": "da3ca867d8a0e53d8c2f170e0f521b2943939c13eb661a1aed601a3cbcb82859"
+    },
+    {
+      "case_id": "CoconutTree_seed0",
+      "path": "CoconutTree_seed0/CoconutTree_seed0.py",
+      "sha256": "37af48b7b7bfda5641b6d05c56785b4578115863d60fe0d3ba2734d29b183203"
+    },
+    {
+      "case_id": "CoffeeTable_seed0",
+      "path": "CoffeeTable_seed0/CoffeeTable_seed0.py",
+      "sha256": "f11b3aa39b1bc1562f4d48eb03e9c29c928e7566c7d6948df779733764831fff"
+    },
+    {
+      "case_id": "ColumnarBaseCactus_seed0",
+      "path": "ColumnarBaseCactus_seed0/ColumnarBaseCactus_seed0.py",
+      "sha256": "f14dd611b543d423fb8ebd8e0d7ec92e4fd624d602956c4c2a7ec1f3ae8e97a2"
+    },
+    {
+      "case_id": "ColumnarCactus_seed0",
+      "path": "ColumnarCactus_seed0/ColumnarCactus_seed0.py",
+      "sha256": "e20c807fdad827cf6d5497b6669cd2fb304c12871f29bc0783e5c2a4832e3014"
+    },
+    {
+      "case_id": "Comforter_seed0",
+      "path": "Comforter_seed0/Comforter_seed0.py",
+      "sha256": "fc7801cea2f39e47bd274b054406e85cde888d7f932506308a5fb03fb5f9baeb"
+    },
+    {
+      "case_id": "Conch_seed0",
+      "path": "Conch_seed0/Conch_seed0.py",
+      "sha256": "8375f09259bbb6cb6a766b390a239fec2c1605e024af4e2f1b313d793bec938e"
+    },
+    {
+      "case_id": "Countertop_seed0",
+      "path": "Countertop_seed0/Countertop_seed0.py",
+      "sha256": "46ab92a2caa42cb6b5e641c06b7e24ab5da173d2905717b4ca4644c0cecf7eac"
+    },
+    {
+      "case_id": "Crab_seed0",
+      "path": "Crab_seed0/Crab_seed0.py",
+      "sha256": "88d6f473d7fa30f10e48031fc5415668c84335b3e28b5400036fb8930dc5f6d7"
+    },
+    {
+      "case_id": "Cup_seed0",
+      "path": "Cup_seed0/Cup_seed0.py",
+      "sha256": "64dbc8b2447c9a2735e71307373753317726ec5ceddec90c7b87092af3d025b6"
+    },
+    {
+      "case_id": "CurvedStaircase_seed0",
+      "path": "CurvedStaircase_seed0/CurvedStaircase_seed0.py",
+      "sha256": "734bb464e1f8b48915384e824bd126441a3f411d2107b50f50033cb9efb17488"
+    },
+    {
+      "case_id": "DandelionSeed_seed0",
+      "path": "DandelionSeed_seed0/DandelionSeed_seed0.py",
+      "sha256": "ee2042c7e814f60ae61c3e80cfb2ff53063c2c5eb9f0567bfc7213432b6753b0"
+    },
+    {
+      "case_id": "Dandelion_seed0",
+      "path": "Dandelion_seed0/Dandelion_seed0.py",
+      "sha256": "602227e70626eaf8b2bdfca29f42dded1ea1efc78c19edef7a205ea2df497da4"
+    },
+    {
+      "case_id": "DeskLamp_seed0",
+      "path": "DeskLamp_seed0/DeskLamp_seed0.py",
+      "sha256": "bc4a92c27f3b0b6adb9072324f9e984db48569b26387296f417ec6c8f65fbffc"
+    },
+    {
+      "case_id": "DiffGrowthBaseCoral_seed0",
+      "path": "DiffGrowthBaseCoral_seed0/DiffGrowthBaseCoral_seed0.py",
+      "sha256": "dc35a8a8b65ffdf95cd6cc5bb846ef7972f15abcf9ac92296d70d1e59fe56790"
+    },
+    {
+      "case_id": "Dishwasher_seed0",
+      "path": "Dishwasher_seed0/Dishwasher_seed0.py",
+      "sha256": "b40e2c7b444d4c757311881638f3e090a19ffa33888e6ab4d5fe01326bcfb353"
+    },
+    {
+      "case_id": "DoorCasing_seed0",
+      "path": "DoorCasing_seed0/DoorCasing_seed0.py",
+      "sha256": "c158f9ae764c3edfe51e2a5f2c5e6b06bf9dfc1ae53bcdadcc8ab4ff3402042f"
+    },
+    {
+      "case_id": "Dragonfly_seed0",
+      "path": "Dragonfly_seed0/Dragonfly_seed0.py",
+      "sha256": "18537a4b770690dc94f3cc5c3010304e91cc4f77eeed1c5f7577496a1d6377a1"
+    },
+    {
+      "case_id": "ElkhornCoral_seed0",
+      "path": "ElkhornCoral_seed0/ElkhornCoral_seed0.py",
+      "sha256": "14a3d98e72a1fcfb0c7dcab4c75fd031e1b42aff3f5612241d81b5c1080bc514"
+    },
+    {
+      "case_id": "FallenTree_seed0",
+      "path": "FallenTree_seed0/FallenTree_seed0.py",
+      "sha256": "4f53331454d6b2a98260089e705ee6fc5ebdbc6e6f6db6c1e429a80522c2df3f"
+    },
+    {
+      "case_id": "FanCoral_seed0",
+      "path": "FanCoral_seed0/FanCoral_seed0.py",
+      "sha256": "eef5b95928577a9a217186055f4824b7ace43ce411448de9dd650ebebf8c5c9a"
+    },
+    {
+      "case_id": "Fern_seed0",
+      "path": "Fern_seed0/Fern_seed0.py",
+      "sha256": "c452568a232704250c8936ed113d98116b91cb93d466df38f054013b50cad32b"
+    },
+    {
+      "case_id": "Fish_seed0",
+      "path": "Fish_seed0/Fish_seed0.py",
+      "sha256": "ff158841d3fd2221153216b36ded039111ca57b1d067acae12137c3b4c2caeb7"
+    },
+    {
+      "case_id": "FloorLamp_seed0",
+      "path": "FloorLamp_seed0/FloorLamp_seed0.py",
+      "sha256": "a061036f8578459e03e78902b4defd2b9f36ea066c43c0fff30ed28af75be812"
+    },
+    {
+      "case_id": "FlowerPlant_seed0",
+      "path": "FlowerPlant_seed0/FlowerPlant_seed0.py",
+      "sha256": "a3cd885a1d259e13ac8968b85a649e6a3abbc704f045a9ab62a6df0318e8fced"
+    },
+    {
+      "case_id": "Flower_seed0",
+      "path": "Flower_seed0/Flower_seed0.py",
+      "sha256": "abfeb97dbf8fb04d7799fbae642cc3152a47cd9a866ad7c4b95a3eee41846508"
+    },
+    {
+      "case_id": "FlyingBird_seed0",
+      "path": "FlyingBird_seed0/FlyingBird_seed0.py",
+      "sha256": "062588d291f376681523ae9120bd8c773fba3e97571ad930b72ee72ebfca0844"
+    },
+    {
+      "case_id": "FoodBag_seed0",
+      "path": "FoodBag_seed0/FoodBag_seed0.py",
+      "sha256": "9961806f564c8ed566083f775e07ee94c7967abcf095efd637e17e7fe9f4eead"
+    },
+    {
+      "case_id": "FoodBox_seed0",
+      "path": "FoodBox_seed0/FoodBox_seed0.py",
+      "sha256": "523b60a96326616f982ba73d4128f091b1d0b801d19292396e03559df8930c2b"
+    },
+    {
+      "case_id": "Fork_seed0",
+      "path": "Fork_seed0/Fork_seed0.py",
+      "sha256": "6f73fcea04d1c0c457fbba363f2ded0ad09e3659881c3f16fc14095dcf8dd6bb"
+    },
+    {
+      "case_id": "FruitApple_seed0",
+      "path": "FruitApple_seed0/FruitApple_seed0.py",
+      "sha256": "c4b556d58c89d8b0f1a0b0dd22c31de317e22b2ac9c6e4d70c89b780329b0fc9"
+    },
+    {
+      "case_id": "FruitBlackberry_seed0",
+      "path": "FruitBlackberry_seed0/FruitBlackberry_seed0.py",
+      "sha256": "0f85e5748ab15211945672a797bc1b4fd414ea961cfc5b6259d4b83596db24ea"
+    },
+    {
+      "case_id": "FruitCoconutgreen_seed0",
+      "path": "FruitCoconutgreen_seed0/FruitCoconutgreen_seed0.py",
+      "sha256": "daa68ba6cd50fd64a8ed6c4182ab7b1599e0d8651965e5d10723b41e9328bb1c"
+    },
+    {
+      "case_id": "FruitCoconuthairy_seed0",
+      "path": "FruitCoconuthairy_seed0/FruitCoconuthairy_seed0.py",
+      "sha256": "0f33561de6013a82e57e39ac8ddc4c1c5bf5e9ec6e4df7bb353e23648a3d58cd"
+    },
+    {
+      "case_id": "FruitContainer_seed0",
+      "path": "FruitContainer_seed0/FruitContainer_seed0.py",
+      "sha256": "483f10c92ef03ac5720ec97d9c1793953ce6afdeee7720835bf526358085999c"
+    },
+    {
+      "case_id": "FruitDurian_seed0",
+      "path": "FruitDurian_seed0/FruitDurian_seed0.py",
+      "sha256": "6057947cf0e6f613c10ce55afa277d055910dcbd2f7e52c7bd5daa9440bd90f1"
+    },
+    {
+      "case_id": "FruitPineapple_seed0",
+      "path": "FruitPineapple_seed0/FruitPineapple_seed0.py",
+      "sha256": "03b398560bb5989bc13ddc57818f1cebe5b4b03e388e9bf02a13d9f5fb17020a"
+    },
+    {
+      "case_id": "FruitStarfruit_seed0",
+      "path": "FruitStarfruit_seed0/FruitStarfruit_seed0.py",
+      "sha256": "785c91b95787afd13ed540ada2ec3f97cfb324e53ff9d25d2d44d7d938d9f285"
+    },
+    {
+      "case_id": "FruitStrawberry_seed0",
+      "path": "FruitStrawberry_seed0/FruitStrawberry_seed0.py",
+      "sha256": "065a12ed9bc7ca6579b60ffa76488ce1895182b87085b6acc92caeed4d709720"
+    },
+    {
+      "case_id": "GlobularBaseCactus_seed0",
+      "path": "GlobularBaseCactus_seed0/GlobularBaseCactus_seed0.py",
+      "sha256": "99764b2c84b86b04d34f919aba59f88c9a761baefa3a6a5267cb8b1336fb485d"
+    },
+    {
+      "case_id": "GlobularCactus_seed0",
+      "path": "GlobularCactus_seed0/GlobularCactus_seed0.py",
+      "sha256": "424d49caa1aef33836ee5fa9064053f29fe9bf9083d8236e2cf8c989c01bd574"
+    },
+    {
+      "case_id": "GlowingRocks_seed0",
+      "path": "GlowingRocks_seed0/GlowingRocks_seed0.py",
+      "sha256": "4ae57d139760d951ddf7880a5a9157c96108e6d031ecd6257bf1fd39d4c59cf0"
+    },
+    {
+      "case_id": "GrassTuft_seed0",
+      "path": "GrassTuft_seed0/GrassTuft_seed0.py",
+      "sha256": "c5bf99984df38f140b4e62a973bc0374b57d8860edcb94f2b4989cc531b806d8"
+    },
+    {
+      "case_id": "GrassesMonocot_seed0",
+      "path": "GrassesMonocot_seed0/GrassesMonocot_seed0.py",
+      "sha256": "c50c6852200afe90c37e3ba77ca6de511b82a317006823d3a3168c86afe92a27"
+    },
+    {
+      "case_id": "Hardware_seed0",
+      "path": "Hardware_seed0/Hardware_seed0.py",
+      "sha256": "367433cf9e795ff8ebdecfb5af429f48c9c86b167ede79721a4ea2a3495d1753"
+    },
+    {
+      "case_id": "Herbivore_seed0",
+      "path": "Herbivore_seed0/Herbivore_seed0.py",
+      "sha256": "822240dfa8e1d4a812b2085ea7dc8893813f15e92c9818bb85b2b528cfc5699f"
+    },
+    {
+      "case_id": "HollowTree_seed0",
+      "path": "HollowTree_seed0/HollowTree_seed0.py",
+      "sha256": "eb8a6342d96935a18f6c99bb61b7a0d911bb007c2e8ea1feabc714310416cc0e"
+    },
+    {
+      "case_id": "HoneycombCoral_seed0",
+      "path": "HoneycombCoral_seed0/HoneycombCoral_seed0.py",
+      "sha256": "ebdd9c91d8ac05a4629f558bb215481fcc12d3a7a2fe206d492d9b6b92dbeff9"
+    },
+    {
+      "case_id": "HookBase_seed0",
+      "path": "HookBase_seed0/HookBase_seed0.py",
+      "sha256": "ea252675ceb98eb5145ee89dbe5e6162732213dad894d661647c0f4f2cf490ce"
+    },
+    {
+      "case_id": "Jar_seed0",
+      "path": "Jar_seed0/Jar_seed0.py",
+      "sha256": "88e3fa8a9a602674b218f9b6e29500b1fe72fd4f756de2636935f671fb2b26a2"
+    },
+    {
+      "case_id": "Jellyfish_seed0",
+      "path": "Jellyfish_seed0/Jellyfish_seed0.py",
+      "sha256": "40bdad7304471c24f185464ad72e6483bc759e1f776e4247b6381d0c91c97c6a"
+    },
+    {
+      "case_id": "KelpMonocot_seed0",
+      "path": "KelpMonocot_seed0/KelpMonocot_seed0.py",
+      "sha256": "63a61cc96f6a284ab31cf3994b3b6c9ef2f986e93b213d6e8f274786a9f9d859"
+    },
+    {
+      "case_id": "KitchenCabinet_seed0",
+      "path": "KitchenCabinet_seed0/KitchenCabinet_seed0.py",
+      "sha256": "06d322c24d27e313959f5077ccba828db7ddfed18dd82c5ab66e1074481fdc0b"
+    },
+    {
+      "case_id": "KitchenIsland_seed0",
+      "path": "KitchenIsland_seed0/KitchenIsland_seed0.py",
+      "sha256": "889bc8ccd1c57d8c0d92c02f78f3158f4c59c300fc53db28267f47d35cdec43f"
+    },
+    {
+      "case_id": "KitchenSpace_seed0",
+      "path": "KitchenSpace_seed0/KitchenSpace_seed0.py",
+      "sha256": "f5411cdc01e208699ec5dd6f0858abbf82c2314b9f18c70a182ca5094bff09f5"
+    },
+    {
+      "case_id": "Knife_seed0",
+      "path": "Knife_seed0/Knife_seed0.py",
+      "sha256": "b2e8980261a8352fd19072054fabcb6f722bd9125f5395ec39b68b4c78545918"
+    },
+    {
+      "case_id": "LShapedStaircase_seed0",
+      "path": "LShapedStaircase_seed0/LShapedStaircase_seed0.py",
+      "sha256": "f5575523d050320d1d8d9115e8f486b424816108a6877d91ec7501a79a8489e5"
+    },
+    {
+      "case_id": "LargePlantContainer_seed0",
+      "path": "LargePlantContainer_seed0/LargePlantContainer_seed0.py",
+      "sha256": "fb52805d443d90631ff7b51661cf8b758d75055be244def474c313c805ef30ea"
+    },
+    {
+      "case_id": "LargeShelf_seed0",
+      "path": "LargeShelf_seed0/LargeShelf_seed0.py",
+      "sha256": "5b1c4954eeb4c9242b64c96b3868204634d6430d6638d077afc31270539541fe"
+    },
+    {
+      "case_id": "LeafBananaTree_seed0",
+      "path": "LeafBananaTree_seed0/LeafBananaTree_seed0.py",
+      "sha256": "e6a8082929523862f2fdf53c11f43bafdf1dbc17433dc9adbf4ddbdd9ed7a1f5"
+    },
+    {
+      "case_id": "LeafBroadleaf_seed0",
+      "path": "LeafBroadleaf_seed0/LeafBroadleaf_seed0.py",
+      "sha256": "d532c5a6678f5a3dcadc3b6cf28d05ad99412f7b9f2d64731aa93f79226c0cd9"
+    },
+    {
+      "case_id": "LeafGinko_seed0",
+      "path": "LeafGinko_seed0/LeafGinko_seed0.py",
+      "sha256": "ef96f809ab236d7d712cc3754775cedfaa70bb05e66a7dea043b63eac912ca2a"
+    },
+    {
+      "case_id": "LeafHeart_seed0",
+      "path": "LeafHeart_seed0/LeafHeart_seed0.py",
+      "sha256": "e41c8d5a657307ef90903a37e39942b9546a059f2353bb88aaa796c068817b3e"
+    },
+    {
+      "case_id": "LeafMaple_seed0",
+      "path": "LeafMaple_seed0/LeafMaple_seed0.py",
+      "sha256": "24c1583fd9084044ebc3b6456e2a884111dcc58caa7dd48464ed71cb94f14aa7"
+    },
+    {
+      "case_id": "LeafPalmPlant_seed0",
+      "path": "LeafPalmPlant_seed0/LeafPalmPlant_seed0.py",
+      "sha256": "226b7bf70c95385a6469906748cf3ff055b6965c3ad4a52ac94c14666c51086c"
+    },
+    {
+      "case_id": "LeafPalmTree_seed0",
+      "path": "LeafPalmTree_seed0/LeafPalmTree_seed0.py",
+      "sha256": "e0cdcb5c583008860dca2929fa9039749f7dbc124066731c2fd4612b17d94f6b"
+    },
+    {
+      "case_id": "LeafPine_seed0",
+      "path": "LeafPine_seed0/LeafPine_seed0.py",
+      "sha256": "b90c8ab92635caff2ab4f49c685e84abcf54297ce8f0f02c721941d33c95f0c4"
+    },
+    {
+      "case_id": "LeafV2_seed0",
+      "path": "LeafV2_seed0/LeafV2_seed0.py",
+      "sha256": "fe5f2636ce546a01f1253b49f64168ea6d41905d8e9a21a44b3221e3183f6cbe"
+    },
+    {
+      "case_id": "Leaf_seed0",
+      "path": "Leaf_seed0/Leaf_seed0.py",
+      "sha256": "8f0b8441dab0eb24b2419d9c5259018748da53533aade4cec70d1e7d2fa5a33d"
+    },
+    {
+      "case_id": "LeatherCoral_seed0",
+      "path": "LeatherCoral_seed0/LeatherCoral_seed0.py",
+      "sha256": "5c0c115f102fade7d781f9fc361d1fa0d5c4fee2989217f509bfa06d48d17c73"
+    },
+    {
+      "case_id": "Lichen_seed0",
+      "path": "Lichen_seed0/Lichen_seed0.py",
+      "sha256": "cda8f02fe9fc16df4f3dbc12dff8dac316d7102ab152c18923f3a8b274411138"
+    },
+    {
+      "case_id": "Lid_seed0",
+      "path": "Lid_seed0/Lid_seed0.py",
+      "sha256": "2d5cc6f14b57cf5b6955e961fb22cf35914f4b5af4be75764ef8aff957e9ea90"
+    },
+    {
+      "case_id": "LiteDoor_seed0",
+      "path": "LiteDoor_seed0/LiteDoor_seed0.py",
+      "sha256": "0d3df469e3488800ef50337a79fdd256ead73d532f4325bbc91ddb102ce84cb4"
+    },
+    {
+      "case_id": "Lobster_seed0",
+      "path": "Lobster_seed0/Lobster_seed0.py",
+      "sha256": "13037c7e700c320c5222599720934bc0d0d0751b5217f798daf5e7dc34187ca4"
+    },
+    {
+      "case_id": "LouverDoor_seed0",
+      "path": "LouverDoor_seed0/LouverDoor_seed0.py",
+      "sha256": "c8fdeda4edfbd8544e522fa321c947b492d43cc56c2ef5d6c362ef77e49aa1bf"
+    },
+    {
+      "case_id": "MaizeMonocot_seed0",
+      "path": "MaizeMonocot_seed0/MaizeMonocot_seed0.py",
+      "sha256": "7f4c6f8f16a81c2a11219d45d1086c7f691b71e5e1706e61b9b6542db822e9bf"
+    },
+    {
+      "case_id": "Mattress_seed0",
+      "path": "Mattress_seed0/Mattress_seed0.py",
+      "sha256": "b52e0955707c8822df99ff8e3875b49287048d1a1fa23238381aff1fa254cfbe"
+    },
+    {
+      "case_id": "Microwave_seed0",
+      "path": "Microwave_seed0/Microwave_seed0.py",
+      "sha256": "a9741e25d27314c0532e42a813df9958e4152f0325ee6408356853fc144e0e5a"
+    },
+    {
+      "case_id": "Mirror_seed0",
+      "path": "Mirror_seed0/Mirror_seed0.py",
+      "sha256": "afd93caefe27116063148c5700316652acca8024a75d2d7b08391fa746dbfca4"
+    },
+    {
+      "case_id": "Monitor_seed0",
+      "path": "Monitor_seed0/Monitor_seed0.py",
+      "sha256": "2370b08e6a117c3ca2c5c66772dd4274e52299eb294ebbdfe7163fd9923c3d3b"
+    },
+    {
+      "case_id": "Moss_seed0",
+      "path": "Moss_seed0/Moss_seed0.py",
+      "sha256": "4debe9608df3807ba52b2edfc5e9fcc6e2f673514444db6a55c8219c0460f6d2"
+    },
+    {
+      "case_id": "MushroomCap_seed0",
+      "path": "MushroomCap_seed0/MushroomCap_seed0.py",
+      "sha256": "a97f3c1ce1de2342483b32eab45e668a75010cb3a958bcb5f93ee1dbe33206ba"
+    },
+    {
+      "case_id": "MushroomGrowth_seed0",
+      "path": "MushroomGrowth_seed0/MushroomGrowth_seed0.py",
+      "sha256": "201c9bb2ac9d2967e07aa52752fd7ff6dbc478d774309b57b549dd9a8a575243"
+    },
+    {
+      "case_id": "MushroomStem_seed0",
+      "path": "MushroomStem_seed0/MushroomStem_seed0.py",
+      "sha256": "9cadd790e4398264d5d9e7a96d11aa662274a4c70b1f6ea4e93b61eb6f1703fb"
+    },
+    {
+      "case_id": "Mushroom_seed0",
+      "path": "Mushroom_seed0/Mushroom_seed0.py",
+      "sha256": "2ae4e791ddbf4c389d9b94828ed2712f59d3a6c794b614c34983528d45420b9f"
+    },
+    {
+      "case_id": "Mussel_seed0",
+      "path": "Mussel_seed0/Mussel_seed0.py",
+      "sha256": "6e1ec915ee1019291c11168139cf730a6afdceb35a7e14e670b63dac97d82f18"
+    },
+    {
+      "case_id": "NatureShelfTrinkets_seed0",
+      "path": "NatureShelfTrinkets_seed0/NatureShelfTrinkets_seed0.py",
+      "sha256": "28b82aac1c7569e0ae652a97cdd7daf6f4971d6fe9f3ef47868c1099ed550816"
+    },
+    {
+      "case_id": "Nautilus_seed0",
+      "path": "Nautilus_seed0/Nautilus_seed0.py",
+      "sha256": "388c5512730f616a98649878f643378b7a2ad426ad35c792c189562414edfa51"
+    },
+    {
+      "case_id": "NumLeafGrass_seed0",
+      "path": "NumLeafGrass_seed0/NumLeafGrass_seed0.py",
+      "sha256": "b768a7215c679fe7ed9cabeefed5c9acaee431dad4e97c0b35ece9a04cb352b5"
+    },
+    {
+      "case_id": "Oven_seed0",
+      "path": "Oven_seed0/Oven_seed0.py",
+      "sha256": "c16ad59ab99f4206600dc87c51630ccdab399e3cd081d0ca77f0f3daca5023c7"
+    },
+    {
+      "case_id": "Pallet_seed0",
+      "path": "Pallet_seed0/Pallet_seed0.py",
+      "sha256": "cb5c483f5ac47817fa2b5d9cab441a4f8856c7902d73c4e6b858f970cbe300f9"
+    },
+    {
+      "case_id": "PalmTree_seed0",
+      "path": "PalmTree_seed0/PalmTree_seed0.py",
+      "sha256": "0859e51249dba75cffa4169aeb2af8875ddb8d49854b4d9843ba0a42751566d0"
+    },
+    {
+      "case_id": "Pan_seed0",
+      "path": "Pan_seed0/Pan_seed0.py",
+      "sha256": "ab04e04c29b1348f5213d7cf8abfc9b3dd4dbcbe7af20b757a69e680cd1f26a2"
+    },
+    {
+      "case_id": "PanelDoor_seed0",
+      "path": "PanelDoor_seed0/PanelDoor_seed0.py",
+      "sha256": "5f3e106be5944229dcf650fdf15aac6a23e681840d6df168e19fb4c606fa236c"
+    },
+    {
+      "case_id": "Pants_seed0",
+      "path": "Pants_seed0/Pants_seed0.py",
+      "sha256": "d90c8b1b7ee1983a75e9c2ab88fe39ec4b89ae2c9a17e04e39f909a82146d4b8"
+    },
+    {
+      "case_id": "Pillar_seed0",
+      "path": "Pillar_seed0/Pillar_seed0.py",
+      "sha256": "a3cfb1ce42b251ad817ea0fc555ddf3d48a02e5922f57ed0fdfaa088c4c4e30f"
+    },
+    {
+      "case_id": "Pillow_seed0",
+      "path": "Pillow_seed0/Pillow_seed0.py",
+      "sha256": "372357c94e9ef0a4006bcfefd0a2cbcc31f56e94a83ba1c31fc667f83b8c0653"
+    },
+    {
+      "case_id": "PineNeedle_seed0",
+      "path": "PineNeedle_seed0/PineNeedle_seed0.py",
+      "sha256": "a10126b2819b31508bd29f3b7fd8a3cfb6a322d57f6f2958ec3333503355751b"
+    },
+    {
+      "case_id": "Pinecone_seed0",
+      "path": "Pinecone_seed0/Pinecone_seed0.py",
+      "sha256": "db6e643263f1f6e831b463d604e3ed515c7e670e2ead4a597f936e5a58ef63ce"
+    },
+    {
+      "case_id": "PlantBananaTree_seed0",
+      "path": "PlantBananaTree_seed0/PlantBananaTree_seed0.py",
+      "sha256": "b54d464d5e5090ed7b0fcc7b4f8ed31b74b43c397ff91329670b60532fe63044"
+    },
+    {
+      "case_id": "PlantContainer_seed0",
+      "path": "PlantContainer_seed0/PlantContainer_seed0.py",
+      "sha256": "eda55356105d1282eb329204c138aaf77acd23d7e85586354e4f01953fa801fd"
+    },
+    {
+      "case_id": "PlantPot_seed0",
+      "path": "PlantPot_seed0/PlantPot_seed0.py",
+      "sha256": "29f9f361b73c4be625690b32429bf8a85d1de19d1edf3e2277cd6858df2eef28"
+    },
+    {
+      "case_id": "PlateBase_seed0",
+      "path": "PlateBase_seed0/PlateBase_seed0.py",
+      "sha256": "17d1c40ef91f73fc5fe310c290ee64047ee7554fbb9fe11a66e7c13ccf0d4fa2"
+    },
+    {
+      "case_id": "PlateOnRackBase_seed0",
+      "path": "PlateOnRackBase_seed0/PlateOnRackBase_seed0.py",
+      "sha256": "014c45a731621abacb24a4df404c5a51fd1483a5a607a08a9fa7a06d27f1ae58"
+    },
+    {
+      "case_id": "PlateRackBase_seed0",
+      "path": "PlateRackBase_seed0/PlateRackBase_seed0.py",
+      "sha256": "9628935fe2e5debddf1165e35ddddf0ba2f135139b9caed3653ae2ee7d88be86"
+    },
+    {
+      "case_id": "Plate_seed0",
+      "path": "Plate_seed0/Plate_seed0.py",
+      "sha256": "c8106ddf013284a9383cb232d2e9a72e0d07467381093ff1597962ffd8d1c48c"
+    },
+    {
+      "case_id": "Pot_seed0",
+      "path": "Pot_seed0/Pot_seed0.py",
+      "sha256": "bc88325233f57c588c895c719c6e4d256d0ba6432531ee0ba727ed931b7f1bb0"
+    },
+    {
+      "case_id": "PrickyPearBaseCactus_seed0",
+      "path": "PrickyPearBaseCactus_seed0/PrickyPearBaseCactus_seed0.py",
+      "sha256": "236739d75bc3e5791264eba1682eb64d875114d27086917aed25eb06bfa5bdaf"
+    },
+    {
+      "case_id": "PrickyPearCactus_seed0",
+      "path": "PrickyPearCactus_seed0/PrickyPearCactus_seed0.py",
+      "sha256": "ec30f32212d68f79de67c7b3d8ac26bdefec1953461e9fcfc463b9d394f30d55"
+    },
+    {
+      "case_id": "Rack_seed0",
+      "path": "Rack_seed0/Rack_seed0.py",
+      "sha256": "49a42e89fbe8b786353bb7cfcdb8c46ea3f0d6750c469b24facd9ff61f3d5a30"
+    },
+    {
+      "case_id": "Raindrop_seed0",
+      "path": "Raindrop_seed0/Raindrop_seed0.py",
+      "sha256": "3354a43adc0175ce299701d8ff1bd7617ca8994d3cc1d44de99730ba39f9c68c"
+    },
+    {
+      "case_id": "RangeHood_seed0",
+      "path": "RangeHood_seed0/RangeHood_seed0.py",
+      "sha256": "f7c19ac711f5c55cfb937ecae969029982854678ce3ac7a5f22d3e01bdbb6339"
+    },
+    {
+      "case_id": "ReactionDiffusionBaseCoral_seed0",
+      "path": "ReactionDiffusionBaseCoral_seed0/ReactionDiffusionBaseCoral_seed0.py",
+      "sha256": "38c97b31926d91be36a3591d6e2c011952b2c6dfb645d1e5cd1115bf6487e0eb"
+    },
+    {
+      "case_id": "ReedBranchMonocot_seed0",
+      "path": "ReedBranchMonocot_seed0/ReedBranchMonocot_seed0.py",
+      "sha256": "037c271bddd2f9ef23137855dbc15abe1b94f01a25ec734584ef3e93286b3f5c"
+    },
+    {
+      "case_id": "ReedEarMonocot_seed0",
+      "path": "ReedEarMonocot_seed0/ReedEarMonocot_seed0.py",
+      "sha256": "fb5dc6b1f87df2b5200cf06c6c2327c6ac88f15e60ae3af024b0a044dd287e33"
+    },
+    {
+      "case_id": "ReedMonocot_seed0",
+      "path": "ReedMonocot_seed0/ReedMonocot_seed0.py",
+      "sha256": "b83eb571d0ae531aedf043f4e3d708deb51ba569b9f4635ae429f11802f0fa1f"
+    },
+    {
+      "case_id": "RottenTree_seed0",
+      "path": "RottenTree_seed0/RottenTree_seed0.py",
+      "sha256": "1437461d25ba8df42fdf535324bb7a73a6bd20597dd595f59925c64bd3ec889b"
+    },
+    {
+      "case_id": "Rug_seed0",
+      "path": "Rug_seed0/Rug_seed0.py",
+      "sha256": "a4ac45467c7b724338af2de1c620ceda8f924b8b477059843ae6f9e6655570b6"
+    },
+    {
+      "case_id": "Scallop_seed0",
+      "path": "Scallop_seed0/Scallop_seed0.py",
+      "sha256": "7b70c58918763ef5cbee89d8fb11b63cc8d4e73f61f6d0bf6c7726815ac9e66f"
+    },
+    {
+      "case_id": "Seaweed_seed0",
+      "path": "Seaweed_seed0/Seaweed_seed0.py",
+      "sha256": "3dba305abd36301d1838274ad7492558cdb4b5fdd1b83f6825f36fb4aa478cbf"
+    },
+    {
+      "case_id": "Shirt_seed0",
+      "path": "Shirt_seed0/Shirt_seed0.py",
+      "sha256": "c715235f4b0a6ab9e0540ca22d9cfe221965c0711650c16abd0e5c773c3e28ba"
+    },
+    {
+      "case_id": "SideTable_seed0",
+      "path": "SideTable_seed0/SideTable_seed0.py",
+      "sha256": "6e368e30d99946d845df4423ecf51f486a86538798edda2536ee7828f16a380a"
+    },
+    {
+      "case_id": "SidetableDesk_seed0",
+      "path": "SidetableDesk_seed0/SidetableDesk_seed0.py",
+      "sha256": "5749c64cf830fe6458d5642fc6cd96161d906c2c513a30b9b63f6bbf02f4452e"
+    },
+    {
+      "case_id": "SimpleBookcase_seed0",
+      "path": "SimpleBookcase_seed0/SimpleBookcase_seed0.py",
+      "sha256": "46b3250bedcbf6b39daece24d1c1c1c342aaf4f044b089e2876f7513656563b8"
+    },
+    {
+      "case_id": "SimpleDesk_seed0",
+      "path": "SimpleDesk_seed0/SimpleDesk_seed0.py",
+      "sha256": "15b547d9ad342a41199476f034ee5705e3e75f566b05e0faa6584066e3249353"
+    },
+    {
+      "case_id": "SingleCabinet_seed0",
+      "path": "SingleCabinet_seed0/SingleCabinet_seed0.py",
+      "sha256": "0db956baef686c10311737c938efffd10385f581d8afea02ac8ef7bb84d35067"
+    },
+    {
+      "case_id": "Sink_seed0",
+      "path": "Sink_seed0/Sink_seed0.py",
+      "sha256": "7f4ee921a00f3df0bc78e043592f84f9c759fccef3064c0b791fd3a3977e92d1"
+    },
+    {
+      "case_id": "SnakePlant_seed0",
+      "path": "SnakePlant_seed0/SnakePlant_seed0.py",
+      "sha256": "1aeeff94c5b291b1d00be88a40321ba133ec58c3d4311d73e5e55fc92294348c"
+    },
+    {
+      "case_id": "Snake_seed0",
+      "path": "Snake_seed0/Snake_seed0.py",
+      "sha256": "5bc9a9f6ea15898db0d8e9fbefde05bf7208647aca262690aebeb6361e4985e7"
+    },
+    {
+      "case_id": "Sofa_seed0",
+      "path": "Sofa_seed0/Sofa_seed0.py",
+      "sha256": "24f0e3b57d7d0808992f45cb9fa095db8076f5581a49cad412022a73074fee4a"
+    },
+    {
+      "case_id": "SpatulaBase_seed0",
+      "path": "SpatulaBase_seed0/SpatulaBase_seed0.py",
+      "sha256": "0140fab42a921222755c88d50976a9c12ffbad2f8ff0e2737cdf49917b52a17e"
+    },
+    {
+      "case_id": "SpatulaOnHookBase_seed0",
+      "path": "SpatulaOnHookBase_seed0/SpatulaOnHookBase_seed0.py",
+      "sha256": "eedc03cba741af7ed4ff197b68b91073f13a656655fab0383b6946a95d183ce4"
+    },
+    {
+      "case_id": "Spatula_seed0",
+      "path": "Spatula_seed0/Spatula_seed0.py",
+      "sha256": "aac2fbec1ac436cdee043aedc18770b21706ffdfd8ea9086720aee2249634645"
+    },
+    {
+      "case_id": "SpiderPlant_seed0",
+      "path": "SpiderPlant_seed0/SpiderPlant_seed0.py",
+      "sha256": "b870dbc10339a90b9e92d865091e8a5306f1553f93c510a32f529f5f27a9325e"
+    },
+    {
+      "case_id": "SpinyLobster_seed0",
+      "path": "SpinyLobster_seed0/SpinyLobster_seed0.py",
+      "sha256": "d8b6f040711bf1650bcdfbf3716b62b5b7780850d1a7ccb5f1f5f6ec4b80c1c4"
+    },
+    {
+      "case_id": "SpiralStaircase_seed0",
+      "path": "SpiralStaircase_seed0/SpiralStaircase_seed0.py",
+      "sha256": "422dc8a3c5f8be856a025434fd0bdf9fa0f52b5509d69034b34d417728657e16"
+    },
+    {
+      "case_id": "Spoon_seed0",
+      "path": "Spoon_seed0/Spoon_seed0.py",
+      "sha256": "785c2f46881e140ab0ff52037d2c29810ad4d7ea68a32f28f0a1efe0d660836d"
+    },
+    {
+      "case_id": "StandingSink_seed0",
+      "path": "StandingSink_seed0/StandingSink_seed0.py",
+      "sha256": "6bb91fe8330f0b8b45878078295de0aade8c0c7f40bdf3e4ef3ca5b58fd6c32e"
+    },
+    {
+      "case_id": "StarCoral_seed0",
+      "path": "StarCoral_seed0/StarCoral_seed0.py",
+      "sha256": "efb19d247d7ae7a43b95cd3170070674baaaad1368c5602c9f60edc6142876c1"
+    },
+    {
+      "case_id": "StraightStaircase_seed0",
+      "path": "StraightStaircase_seed0/StraightStaircase_seed0.py",
+      "sha256": "8aed6ac873393646dd06c312567028145c2c161a5d49e394a0511892952ac4f9"
+    },
+    {
+      "case_id": "Succulent_seed0",
+      "path": "Succulent_seed0/Succulent_seed0.py",
+      "sha256": "e937c3d6530282696103f25ee02cf1f0caad1c00afa78035faf4c95a30a890ce"
+    },
+    {
+      "case_id": "TVStand_seed0",
+      "path": "TVStand_seed0/TVStand_seed0.py",
+      "sha256": "09a3601134de4f4d3cdeb2e18b50c1eef4345b1e55c65f4bce5789cfb8723e00"
+    },
+    {
+      "case_id": "TV_seed0",
+      "path": "TV_seed0/TV_seed0.py",
+      "sha256": "fc1da40de5b47169ec4b90e922400a5e0244f5be2e0c2d8de60616f8bc073c04"
+    },
+    {
+      "case_id": "TableCocktail_seed0",
+      "path": "TableCocktail_seed0/TableCocktail_seed0.py",
+      "sha256": "1f054958d85d8dfdb223b1f6fcebc58f88f4e4064f4e2c0d1781d436e535e902"
+    },
+    {
+      "case_id": "TableCoral_seed0",
+      "path": "TableCoral_seed0/TableCoral_seed0.py",
+      "sha256": "af0cfdfd399ea9e16f27e6bf4cfde8da671d491db6c1580f224006cbdcd37464"
+    },
+    {
+      "case_id": "TableDining_seed0",
+      "path": "TableDining_seed0/TableDining_seed0.py",
+      "sha256": "7668ace95f35f82d820334812cd4f7bdc46be99cf7534397aebb706b8f197802"
+    },
+    {
+      "case_id": "Tap_seed0",
+      "path": "Tap_seed0/Tap_seed0.py",
+      "sha256": "4d245d5ab6262861f93ffa7d358ce5bb9e11ecf5a47fb4e8f5201244dfc80092"
+    },
+    {
+      "case_id": "TaroMonocot_seed0",
+      "path": "TaroMonocot_seed0/TaroMonocot_seed0.py",
+      "sha256": "b58dc2567dcc28b65de5483a7f4f022ce41d9bcdb9e6bcf334fe1d15b94290e2"
+    },
+    {
+      "case_id": "Toilet_seed0",
+      "path": "Toilet_seed0/Toilet_seed0.py",
+      "sha256": "fb262d8537395c56ffeb8c1e7d59645735c738bec0f80dcdc971c98f86997ae7"
+    },
+    {
+      "case_id": "Towel_seed0",
+      "path": "Towel_seed0/Towel_seed0.py",
+      "sha256": "2f9f2d97def2d96ee20c8bfe04255304d17b0992496c19c2e433ba09e37fa48c"
+    },
+    {
+      "case_id": "TreeBaseCoral_seed0",
+      "path": "TreeBaseCoral_seed0/TreeBaseCoral_seed0.py",
+      "sha256": "5cdf455ca3ffabae09cce7034ff721e5e1fce01ad033097f068c9d1193f6967b"
+    },
+    {
+      "case_id": "TreeFlower_seed0",
+      "path": "TreeFlower_seed0/TreeFlower_seed0.py",
+      "sha256": "e7a223b35eba21a4200254aacc42dee70f4443478fcad549d2ca2eeccf80a00a"
+    },
+    {
+      "case_id": "Tree_seed0",
+      "path": "Tree_seed0/Tree_seed0.py",
+      "sha256": "422ddbcf67436638ecd591d4b3b1534fc52340b78b2ad403ae9fe585ad906c02"
+    },
+    {
+      "case_id": "TriangleShelf_seed0",
+      "path": "TriangleShelf_seed0/TriangleShelf_seed0.py",
+      "sha256": "41a18cf893630dd25a30cd4df57b8d21619af8580cd1776ad67b8be5e44abbc5"
+    },
+    {
+      "case_id": "TruncatedTree_seed0",
+      "path": "TruncatedTree_seed0/TruncatedTree_seed0.py",
+      "sha256": "ae04da287064e722e5295587ff8f13d93772ec6f7bceb4e14a53a668f785b1b2"
+    },
+    {
+      "case_id": "TubeCoral_seed0",
+      "path": "TubeCoral_seed0/TubeCoral_seed0.py",
+      "sha256": "d3d7d2398b1a844567027d910ec7d658ddba8da0981a31769b4efa1406a72b11"
+    },
+    {
+      "case_id": "TussockMonocot_seed0",
+      "path": "TussockMonocot_seed0/TussockMonocot_seed0.py",
+      "sha256": "04cc91c2e920bb0cf3369f1e70d2e790aaf18175c73973514520759487328211"
+    },
+    {
+      "case_id": "TwigCoral_seed0",
+      "path": "TwigCoral_seed0/TwigCoral_seed0.py",
+      "sha256": "ad1f2274ce17a42cf844596df5f6739a04fb4d5a03490c1fce87aa94010ac972"
+    },
+    {
+      "case_id": "UShapedStaircase_seed0",
+      "path": "UShapedStaircase_seed0/UShapedStaircase_seed0.py",
+      "sha256": "c715a27c67e9010384c65dbb2b8543c8ef53aa23e731ef2c254b17711368d5b2"
+    },
+    {
+      "case_id": "Urchin_seed0",
+      "path": "Urchin_seed0/Urchin_seed0.py",
+      "sha256": "e2474ecf192b3716e36b10f807f070243aeb13d5854571cb4d8c2a5df453867f"
+    },
+    {
+      "case_id": "Vase_seed0",
+      "path": "Vase_seed0/Vase_seed0.py",
+      "sha256": "27f343668021f82ac55239e6f4899f44af2b0f117335b4ef65130e06e26fc7e6"
+    },
+    {
+      "case_id": "VeratrumBranchMonocot_seed0",
+      "path": "VeratrumBranchMonocot_seed0/VeratrumBranchMonocot_seed0.py",
+      "sha256": "e69c0387093aa1d1d1630fb6b5c9263bdd71bf8a2d1b151f96fd3bef3cfcdacb"
+    },
+    {
+      "case_id": "VeratrumEarMonocot_seed0",
+      "path": "VeratrumEarMonocot_seed0/VeratrumEarMonocot_seed0.py",
+      "sha256": "8e2f8c68c5f71371d538a251e03939dc88facc521f8f2c8b74ff9b3533da7974"
+    },
+    {
+      "case_id": "VeratrumMonocot_seed0",
+      "path": "VeratrumMonocot_seed0/VeratrumMonocot_seed0.py",
+      "sha256": "59da3c8b439c0c9267ecf992282052bba0ee9bda0485873132db9f3b9fa15a9c"
+    },
+    {
+      "case_id": "Volute_seed0",
+      "path": "Volute_seed0/Volute_seed0.py",
+      "sha256": "60a2322dea95007d54fae424e144412d3133f823caa96610a5f82190e5e8f6af"
+    },
+    {
+      "case_id": "WallArt_seed0",
+      "path": "WallArt_seed0/WallArt_seed0.py",
+      "sha256": "aa3279a97b1c1e36df1aaa9db9041e47bfad7958de2de3c4fef2805ffd7c9e42"
+    },
+    {
+      "case_id": "WallShelf_seed0",
+      "path": "WallShelf_seed0/WallShelf_seed0.py",
+      "sha256": "c4d7fb2233c15c5400508b780acd04e2d890340676f664d6fd7e3bca0acbece6"
+    },
+    {
+      "case_id": "WheatEarMonocot_seed0",
+      "path": "WheatEarMonocot_seed0/WheatEarMonocot_seed0.py",
+      "sha256": "58f885464477102efa3e08bdbbddf6e6c0cfb1c1004fba0fbe3f7bfe6400847e"
+    },
+    {
+      "case_id": "WheatMonocot_seed0",
+      "path": "WheatMonocot_seed0/WheatMonocot_seed0.py",
+      "sha256": "20bdd691c36b2bb7f273bb608658dcf4fd2a5aff8b56a851f86cf41797ef8366"
+    },
+    {
+      "case_id": "Window_seed0",
+      "path": "Window_seed0/Window_seed0.py",
+      "sha256": "a62923374b0814cfdeccfe48d4ce035cf5bc2cd46f74e8d84673475bb4312a05"
+    },
+    {
+      "case_id": "Wineglass_seed0",
+      "path": "Wineglass_seed0/Wineglass_seed0.py",
+      "sha256": "0b824fc1e9dc1242617f04db6fe571ff27b981f1d09ae1c63e8e959910a11014"
+    }
+  ],
+  "inventory_sha256": "fab3c928af5e9a34136ef49dd27f3230429e1ebbef1af0c4d3f4a3b4fcfcf6f8"
+}

@@ -1,0 +1,8 @@
+# Python dependencies of the isolated renderer (inside the sandbox runtime only).
+# TeX Live / Poppler / Chromium are native payloads of the sandbox runtime.
+cairosvg==2.8.2
+playwright==1.55.0
+pdf2image==1.17.0
+rdkit==2025.9.1
+pillow==11.3.0
+matplotlib==3.10.7
