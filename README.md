@@ -4,7 +4,7 @@ Yuanpeng Tu<sup>1</sup>, Zhe Wang<sup>2</sup>, Shanlin Sun<sup>2</sup>, Yunpeng 
 
 <sup>1</sup>The University of Hong Kong · <sup>2</sup>University of California, Irvine · <sup>3</sup>National University of Singapore
 
-[Project page](https://yuanpengtu.github.io/tricoder/) · [arXiv](TODO) · [Supplementary material](supplementary.pdf)
+[Project page](https://yuanpengtu.github.io/tricoder/) · [arXiv](TODO) · [Model](https://huggingface.co/yuanpenghku/TriCoder) · [Supplementary material](supplementary.pdf)
 
 Code release for the paper *TriCoder: One Visual Coder for 3D Modeling, 2D Graphics, and Scientific Plots*. It contains
 
@@ -290,7 +290,7 @@ python scripts/tables_3dcodebench.py EVAL_DIRS... \
 The official UniSVG score of TriCoder is the mean of the two seeds' official
 scores; every other TriCoder cell is the per-item mean. RL checkpoints are
 saved as FSDP shards: merge them to a Hugging Face model with the model merger
-of the pinned EasyR1 checkout (`third_party/VinciCoder`) before evaluation. Checkpoints and evaluation outputs: TODO (download links).
+of the pinned EasyR1 checkout (`third_party/VinciCoder`) before evaluation. Released checkpoints (Hugging Face format, step 237): [yuanpenghku/TriCoder](https://huggingface.co/yuanpenghku/TriCoder) (RL seed 1 at the root, RL seed 2 in `seed2/`).
 
 ## Test-time fitting and selection for image-to-3D (`testtime3d/`)
 
