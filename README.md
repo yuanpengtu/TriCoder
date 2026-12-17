@@ -7,7 +7,7 @@
 <sup>1</sup>The University of Hong Kong &nbsp;·&nbsp; <sup>2</sup>University of California, Irvine &nbsp;·&nbsp; <sup>3</sup>National University of Singapore
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/tricoder/)
-[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-TriCoder--8B-ffc107?style=flat-square)](https://huggingface.co/yuanpenghku/TriCoder)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-TriCoder--8B-ffc107?style=flat-square)](https://huggingface.co/Tuyuanpeng/TriCoder)
 [![Supplementary](https://img.shields.io/badge/Supplementary-PDF-b31b1b?style=flat-square)](supplementary.pdf)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
@@ -17,7 +17,7 @@
 
 ## 🔥 News
 
-- **[2026/12]** Code, checkpoints ([🤗 yuanpenghku/TriCoder](https://huggingface.co/yuanpenghku/TriCoder)) and supplementary material are released.
+- **[2026/12]** Code, checkpoints ([🤗 Tuyuanpeng/TriCoder](https://huggingface.co/Tuyuanpeng/TriCoder)) and supplementary material are released.
 
 ## 💡 TL;DR
 
@@ -322,7 +322,7 @@ python scripts/tables_3dcodebench.py EVAL_DIRS... \
 The official UniSVG score of TriCoder is the mean of the two seeds' official
 scores; every other TriCoder cell is the per-item mean. RL checkpoints are
 saved as FSDP shards: merge them to a Hugging Face model with the model merger
-of the pinned EasyR1 checkout (`third_party/VinciCoder`) before evaluation. Released checkpoints (Hugging Face format, step 237): [yuanpenghku/TriCoder](https://huggingface.co/yuanpenghku/TriCoder) (RL seed 1 at the root, RL seed 2 in `seed2/`).
+of the pinned EasyR1 checkout (`third_party/VinciCoder`) before evaluation. Released checkpoints (Hugging Face format, step 237): [Tuyuanpeng/TriCoder](https://huggingface.co/Tuyuanpeng/TriCoder) (RL seed 1 at the root, RL seed 2 in `seed2/`).
 
 ## Test-time fitting and selection for image-to-3D (`testtime3d/`)
 
