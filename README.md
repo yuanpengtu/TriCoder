@@ -4,7 +4,7 @@ Yuanpeng Tu<sup>1</sup>, Zhe Wang<sup>2</sup>, Shanlin Sun<sup>2</sup>, Yunpeng 
 
 <sup>1</sup>The University of Hong Kong · <sup>2</sup>University of California, Irvine · <sup>3</sup>National University of Singapore
 
-[Project page](https://yuanpengtu.github.io/tricoder/) · [arXiv](TODO) · [Model](https://huggingface.co/yuanpenghku/TriCoder) · [Supplementary material](supplementary.pdf)
+[Project page](https://yuanpengtu.github.io/tricoder/) · [Model](https://huggingface.co/yuanpenghku/TriCoder) · [Supplementary material](supplementary.pdf)
 
 Code release for the paper *TriCoder: One Visual Coder for 3D Modeling, 2D Graphics, and Scientific Plots*. It contains
 
@@ -399,10 +399,9 @@ repositories are cloned at pinned revisions (see the install section).
 ## Citation
 
 ```bibtex
-@article{tu2026tricoder,
+@misc{tu2026tricoder,
   title   = {TriCoder: One Visual Coder for 3D Modeling, 2D Graphics, and Scientific Plots},
   author  = {Tu, Yuanpeng and Wang, Zhe and Sun, Shanlin and Chen, Yunpeng},
-  journal = {arXiv preprint arXiv:TODO},
   year    = {2026}
 }
 ```
