@@ -1,10 +1,42 @@
+<div align="center">
+
 # TriCoder: One Visual Coder for 3D Modeling, 2D Graphics, and Scientific Plots
 
-Yuanpeng Tu<sup>1</sup>, Zhe Wang<sup>2</sup>, Shanlin Sun<sup>2</sup>, Yunpeng Chen<sup>3</sup>
+[Yuanpeng Tu](https://yuanpengtu.github.io/)<sup>1</sup>, Zhe Wang<sup>2</sup>, Shanlin Sun<sup>2</sup>, Yunpeng Chen<sup>3</sup>
 
-<sup>1</sup>The University of Hong Kong · <sup>2</sup>University of California, Irvine · <sup>3</sup>National University of Singapore
+<sup>1</sup>The University of Hong Kong &nbsp;·&nbsp; <sup>2</sup>University of California, Irvine &nbsp;·&nbsp; <sup>3</sup>National University of Singapore
 
-[Project page](https://yuanpengtu.github.io/tricoder/) · [Model](https://huggingface.co/yuanpenghku/TriCoder) · [Supplementary material](supplementary.pdf)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f72ff?style=flat-square)](https://yuanpengtu.github.io/tricoder/)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-TriCoder--8B-ffc107?style=flat-square)](https://huggingface.co/yuanpenghku/TriCoder)
+[![Supplementary](https://img.shields.io/badge/Supplementary-PDF-b31b1b?style=flat-square)](supplementary.pdf)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+</div>
+
+<p align="center"><img src="assets/teaser.png" width="100%"></p>
+
+## 🔥 News
+
+- **[2026/12]** Code, checkpoints ([🤗 yuanpenghku/TriCoder](https://huggingface.co/yuanpenghku/TriCoder)) and supplementary material are released.
+
+## 💡 TL;DR
+
+One 8B vision-language model, trained with mixed LoRA SFT and then multi-task GRPO on seven benchmarks, improves over its own SFT start on **3D modeling** (Blender Python), **2D visual-to-code** (charts, web pages, molecules, SVG) and **scientific plots** (Python, R, LaTeX) at once, with **no multi-task tax**. What matters is **consistency between training and evaluation**: *execute as you evaluate*, and *sample what you differentiate*.
+
+## ✨ Highlights
+
+- **One generalist, three program families.** No task-specific heads, loss weights, advantage normalization or gradient projection; at equal data it matches the 2D and 3D specialists and beats the plot specialist.
+- **Two consistency rules.** Rewards come from running each program in the benchmark's own sandbox, and rollouts are sampled from the distribution the learner differentiates; a truncated sampler with a full-softmax learner collapsed our first run within about 100 steps.
+- **Gains over its SFT start in every family:** +7.5 text-to-3D executability, +17.0 / +10.2 / +21.6 plot MMOS in Python / R / LaTeX, +14.9 Image2Struct, and parity with the 2D-only VinciCoder-8B on 2D.
+- **An honest look at 3D.** RL sharpens rather than expands (nine in ten outputs on unseen 3D generators copy a training program); a frozen test-time geometry fit adds 20.4 points of tight-Chamfer accuracy, and a model-free visual hull shows the 3D metrics mostly reward silhouettes.
+
+<p align="center"><img src="assets/transfer.png" width="85%"></p>
+<p align="center"><sub><b>Where the gains come from.</b> (a) Gain over SFT-clean when RL uses only one family's share of the data or all of it. (b) TriCoder minus the specialist trained on the same per-family data.</sub></p>
+
+<p align="center"><img src="assets/qualitative.png" width="100%"></p>
+<p align="center"><sub><b>Qualitative results, drawn at random.</b> Target, SFT-orig and TriCoder renders with each benchmark's per-problem metric.</sub></p>
+
+## 📦 What is in this repository
 
 Code release for the paper *TriCoder: One Visual Coder for 3D Modeling, 2D Graphics, and Scientific Plots*. It contains
 
